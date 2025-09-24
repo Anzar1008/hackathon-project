@@ -1,3 +1,4 @@
+HEAD
 # Nabha Digital Learning Platform
 
 A comprehensive digital learning platform designed specifically for rural school students in Nabha, Punjab. This React.js application provides accessible, high-quality educational content with offline capabilities and multilingual support.
@@ -242,3 +243,6 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 ---
 
 **Made with ❤️ for rural students in Nabha, Punjab**
+
+# hackathon-project
+ee72818af8297151dfcebb542256ff9d1a07d879
